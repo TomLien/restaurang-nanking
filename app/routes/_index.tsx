@@ -38,7 +38,7 @@ export default function Index() {
       <Nav />
       <Hero />
       <div style={{ display: "flex", justifyContent: "center", margin: "2rem 0" }}>
-        <img src="/stängning-22.png" alt="Semester" width={600} />
+        <img src="/public/julstängt-26.png" alt="Semester" width={600} />
       </div>
       <Carousel />
       <main>
